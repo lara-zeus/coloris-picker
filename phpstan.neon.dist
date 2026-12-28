@@ -1,0 +1,12 @@
+parameters:
+    level: 6
+    paths:
+        - src
+
+    checkOctaneCompatibility: true
+    checkModelProperties: true
+    treatPhpDocTypesAsCertain: false
+
+    ignoreErrors:
+        -
+            identifier: missingType.iterableValue

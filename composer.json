@@ -1,0 +1,81 @@
+{
+    "name": "lara-zeus/coloris-picker",
+    "description": "A FilamentPHP color picker form field powered by Coloris JS with themes, swatches, alpha, format toggle, and recent colors.",
+    "keywords": [
+        "laravel",
+        "lara-zeus",
+        "coloris",
+        "color",
+        "picker",
+        "color-picker",
+        "swatches",
+        "form",
+        "forms",
+        "field",
+        "filamentphp"
+    ],
+    "homepage": "https://larazeus.com/coloris-picker",
+    "support": {
+        "issues": "https://github.com/lara-zeus/coloris-picker/issues",
+        "source": "https://github.com/lara-zeus/coloris-picker"
+    },
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Lara Zeus (Ash)",
+            "email": "info@larazeus.com"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "filament/filament": "^5.0",
+        "spatie/laravel-package-tools": "^1.16"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.0",
+        "laravel/pint": "^1.24",
+        "nunomaduro/collision": "^8.0",
+        "orchestra/testbench": "^11.0",
+        "pestphp/pest": "^4.7",
+        "pestphp/pest-plugin-laravel": "^4.1",
+        "phpstan/extension-installer": "^1.4",
+        "phpstan/phpstan": "^2.1",
+        "phpstan/phpstan-deprecation-rules": "^2.0",
+        "phpstan/phpstan-phpunit": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "LaraZeus\\ColorisPicker\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests"
+        }
+    },
+    "scripts": {
+        "analyse": "vendor/bin/phpstan analyse",
+        "format": "vendor/bin/pint",
+        "pint": "vendor/bin/pint",
+        "test": "vendor/bin/pest",
+        "test:phpstan": "vendor/bin/phpstan analyse"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "phpstan/extension-installer": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "pestphp/pest-plugin": true
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "LaraZeus\\ColorisPicker\\ColorisPickerServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
